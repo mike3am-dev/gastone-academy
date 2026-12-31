@@ -1,0 +1,151 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--ink:#152f2c;--green:#006757;--muted:#526963;--line:#e4e9e3;--mint:#d9f6ec;--pad:clamp(16px,5vw,26px);--bottom:env(safe-area-inset-bottom,0px);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:#faf9f4;color:var(--ink);color-scheme:light}
+body,h1,h2,h3,p{margin:0}
+main{max-width:620px;margin:auto;padding:calc(18px + env(safe-area-inset-top,0px)) max(var(--pad),env(safe-area-inset-right)) calc(28px + var(--bottom)) max(var(--pad),env(safe-area-inset-left))}
+main.withNav{padding-bottom:calc(106px + var(--bottom))}
+button,input,textarea,select{font:inherit;color:inherit}
+button,.upload,summary{cursor:pointer;touch-action:manipulation}
+button,.upload{background:transparent;border:0;display:flex;align-items:center;justify-content:center;gap:10px;font-weight:650;min-height:44px;padding:0;line-height:1.2}
+button:active,.upload:active{filter:brightness(.93);transform:scale(.987)}
+:focus-visible{outline:3px solid #e39410;outline-offset:3px}
+svg{flex:none}
+h1,h2,h3,b,strong{line-height:1.14;font-weight:730}
+h1{font-size:clamp(31px,8vw,40px);letter-spacing:-.05em}
+h2{font-size:21px;letter-spacing:-.035em}
+h3{font-size:18px;letter-spacing:-.02em}
+p{margin:12px 0 16px;color:#425853;overflow-wrap:anywhere}
+p:last-child{margin-bottom:0}
+small,.hint{display:block;color:var(--muted);font-size:14px;line-height:1.4;font-weight:450;margin-top:4px}
+header,.row,.line,.meta,.eyebrow,.clock{display:flex;align-items:center;gap:12px}
+header{margin-bottom:20px}
+.line{justify-content:space-between}
+.round,.badge,.bubble,.medal{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;background:white;border:1px solid var(--line);color:var(--green)}
+.brand{gap:9px;font-size:21px;letter-spacing:-.045em;margin-bottom:23px}
+.brand img{width:39px;height:39px;border-radius:12px}
+.brand span,.link,a{color:var(--green)}
+.brand .round,.end{margin-left:auto}
+.day{margin-bottom:17px}
+.day span{text-transform:capitalize;font-size:14px;color:var(--muted);font-weight:550}
+.day span:first-letter{text-transform:uppercase}
+.mission{position:relative;overflow:hidden;border-radius:26px;background:#67bf92;isolation:isolate}
+.scene{height:clamp(214px,57vw,281px);position:relative}
+.park{position:absolute;width:100%;height:118%;inset:0;z-index:-1}
+.dog{width:150px;display:block;margin:auto}
+.scene .dog{position:absolute;right:1%;width:57%;max-height:92%;bottom:-2%;object-fit:contain;object-position:bottom right}
+.heroCopy{padding:clamp(18px,5.4vw,27px);position:relative}
+.eyebrow{font-size:11.5px;line-height:1.2;text-transform:uppercase;color:var(--green);font-weight:750;letter-spacing:.065em;gap:6px}
+.heroCopy h1{font-size:clamp(36px,10.6vw,52px);margin:15px 0 4px;line-height:1;color:#103d34;max-width:65%}
+.heroCopy h3{max-width:53%;line-height:1.2;font-size:clamp(16px,4.4vw,21px);font-weight:600}
+.meta{gap:6px;font-size:14px;margin-top:16px;color:#23483f;font-weight:550}
+.meta i{width:4px;height:4px;background:currentColor;border-radius:50%}
+.primary,.secondary{width:100%;border-radius:17px;font-size:17px;min-height:56px;padding:13px 10px;background:var(--green);color:white;margin-top:14px}
+.secondary{background:#e2f2eb;color:#005647}
+.mission button{width:calc(100% - 32px);margin:6px 16px 16px;position:relative;background:#00594c}
+.side>.line{margin:14px 0 5px}
+.link{gap:3px;font-size:15px;font-weight:650}
+.card{background:white;border:1px solid var(--line);border-radius:21px;margin:14px 0;padding:19px;box-shadow:0 2px 3px #29483d04;min-width:0}
+.stats{margin:0}
+.medal{background:#fff1cd;color:#945207;border:0;border-radius:15px;width:47px;height:47px}
+.medal svg{fill:#ffbf30;stroke:#ab6800;stroke-width:1.7}
+.grow{flex:1}
+.score{color:var(--green);font-size:30px;letter-spacing:-.04em}
+.score small{display:inline;font-size:17px;font-weight:600}
+.segments{display:flex;gap:5px;margin:17px 0 11px}
+.segments i{flex:1;height:10px;border-radius:9px;background:#e6eeea}
+.segments .yes{background:#079576}
+.segments .later{background:#efa72c}
+.stats p{font-size:14px;margin:0}
+.stats p b{color:var(--ink)}
+.walk{width:100%;text-align:left;padding-block:16px;gap:13px;font-size:16px;margin-bottom:0}
+.peach{background:#ffeadb;color:#b24f20;border:0;width:47px;height:47px;border-radius:15px}
+.walk>svg{color:var(--green)}
+nav{position:fixed;z-index:5;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:center;padding:8px 8px calc(7px + var(--bottom))}
+nav button{min-height:57px;flex-direction:column;gap:5px;color:#5a6e69;font-size:12px;flex:1;max-width:146px;border-radius:17px}
+nav button.active{color:var(--green);background:#e2f6ee;font-weight:750}
+nav .active svg{stroke-width:2.4}
+.grid .card h2{margin:7px 0 12px}
+.lesson{justify-content:flex-start;text-align:left;width:100%;min-height:57px;padding:6px 9px;border-radius:14px}
+.bubble{width:32px;height:32px;background:var(--mint);border:0}
+.current{background:#e4f8ef;color:var(--green)}
+.current .bubble{color:white;background:var(--green)}
+.locked,.locked .bubble{color:var(--muted)}
+.locked .bubble{background:#eef1ef}
+summary{font-weight:650;min-height:44px;align-content:center}
+summary small{margin:0 0 4px}
+details.card{padding-block:13px}
+details a{display:block;padding:10px 0}
+.notice{padding:16px;color:#294c43;background:#e1f4eb;border-radius:17px;margin:15px 0}
+label{display:block;font-weight:600;font-size:15px}
+label+label{margin-top:17px}
+input:not([type=checkbox]),textarea,select{display:block;width:100%;max-width:100%;min-width:0;min-height:48px;border:1px solid #ccd7d1;background:#fcfdfc;border-radius:12px;padding:11px;font-size:16px;font-weight:400;margin:6px 0 0;resize:vertical}
+.tick{display:flex;gap:11px;align-items:flex-start;cursor:pointer;font-weight:500;min-height:44px}
+input[type=checkbox]{flex:none;width:25px;height:25px;accent-color:var(--green);margin:0}
+.textBtn{width:100%;min-height:51px;color:#405650;margin-top:5px}
+.upload{position:relative;overflow:hidden}
+.upload input{opacity:0;position:absolute;inset:0;cursor:pointer}
+.empty{text-align:center;padding:28px 14px}
+.empty .dog{margin-bottom:14px}
+.pre{white-space:pre-wrap}
+.session{min-height:calc(100dvh - 46px - env(safe-area-inset-top,0px) - var(--bottom));display:flex;flex-direction:column}
+.clock{gap:6px;font-variant-numeric:tabular-nums;color:var(--green);font-weight:650}
+.coach{margin:auto 0;padding:12px 0}
+.coach p,.coach .notice{font-size:18px;line-height:1.42}
+.coach h1{margin-top:8px}
+.portrait{background:var(--mint);border-radius:50%;width:135px;height:135px;margin:0 auto 20px;display:grid;place-items:center}
+.portrait.soft{background:#fff0d4}
+.portrait .dog{width:93%}
+.actions{position:sticky;bottom:0;padding:4px 0 var(--bottom);background:#faf9f4}
+.actions .secondary{background:white;border:2px solid #a3c6b8}
+.actions .primary,.actions .secondary{min-height:60px;font-size:19px;margin-top:9px}
+#status:not(:empty){position:fixed;z-index:10;bottom:calc(82px + var(--bottom));left:50%;transform:translateX(-50%);background:var(--ink);color:white;width:max-content;max-width:90%;padding:14px 19px;border-radius:17px;font-size:15px;pointer-events:none}
+@media(min-width:680px){
+.dashboard,.pathPage{max-width:1050px}
+.layout,.grid{display:grid;grid-template-columns:1.06fr 1fr;gap:20px;align-items:start}
+.grid .card{margin:0}
+.side>.line{margin:0 0 8px}
+.mission{align-self:stretch;display:flex;flex-direction:column}
+.scene{flex:1;min-height:255px}
+.heroCopy{padding:21px}
+.heroCopy h1{font-size:42px}
+.heroCopy h3{font-size:18px}
+.scene .dog{width:58%}
+.stats{padding:18px}
+.walk{margin-top:17px}
+main:has(.session){max-width:960px}
+.session{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:auto auto 1fr;column-gap:35px}
+.session>.line,.session>.segments{grid-column:span 2}
+.actions{align-self:end}
+}
+@media(min-width:950px){
+.dashboard,.pathPage{padding-top:45px}
+.day{margin:34px 0 23px}
+.layout{gap:32px}
+.scene{min-height:310px}
+.heroCopy{padding:28px}
+.heroCopy h1{font-size:53px}
+.stats,.walk{padding:25px}
+.side>.line{margin-bottom:14px}
+.segments{margin:24px 0 18px}
+}
+@media(max-height:760px){.portrait{display:none}.brand{margin-bottom:11px}.day{margin-bottom:12px}.coach p,.coach .notice{font-size:16px}.actions .primary,.actions .secondary{min-height:52px}.session{min-height:calc(100dvh - 38px - env(safe-area-inset-top,0px) - var(--bottom))}}
+@media(max-height:510px){.actions{position:static}.session{row-gap:0}.session .segments{margin:9px 0}.coach h1{font-size:26px}.coach{padding:4px 0}.coach .notice{padding:10px;margin:8px 0}.coach p{margin:8px 0}}
+@media(max-width:365px){.brand{font-size:19px}.heroCopy{padding:16px}.meta{font-size:12px;gap:4px}.scene .dog{width:54%}.row{gap:9px}.stats,.walk{padding:14px}.stats h3{font-size:16px}.stats small,.walk small{font-size:13px}.stats .medal,.walk .badge{height:39px;width:39px}.walk b{font-size:15px}.eyebrow{font-size:10px}.score{font-size:25px}.heroCopy h1{font-size:32px}.heroCopy h3{font-size:15px}.day span{font-size:12px}}
+
+.day span{text-transform:none}
+.scene{container-type:inline-size}
+.scene .dog{width:53%;right:.8%}
+.heroCopy{padding:6cqw}
+.heroCopy h1{font-size:min(11.9cqw,56px);max-width:49%}
+.heroCopy.long h1{font-size:min(9cqw,40px);line-height:1.04}
+.heroCopy h3{max-width:48%;font-size:min(4.85cqw,21px)}
+.meta{font-size:min(3.9cqw,16px);gap:min(1.4cqw,6px);margin-top:13px}
+.meta svg{width:4.7cqw;max-width:19px}
+.long .meta{margin-top:8px}
+.eyebrow{letter-spacing:.045em}
+@container(max-width:325px){.heroCopy{padding:5cqw}.heroCopy h1{margin-top:11px}.heroCopy h3{font-size:5cqw}.meta{font-size:4.1cqw}}
+@media(min-width:680px) and (max-width:820px){.layout{gap:16px}.stats,.walk{padding:15px}.row{gap:9px}.stats h3{font-size:16px}.stats small,.walk small{font-size:13px}.walk b{font-size:15px}}
+@media(min-width:680px) and (min-height:570px){.actions{align-self:center}}
+@media(max-height:820px){.portrait{width:100px;height:100px;margin-bottom:12px}.coach p,.coach .notice{font-size:17px}}
+.scene:has(.long) .dog{width:49%}
+.long h3{font-size:min(4.55cqw,20px)}
+.heroCopy.long h1{font-size:min(8.35cqw,42px)}

@@ -1,0 +1,6 @@
+Gastone-*.json
+Gastone-*.txt
+*.zip
+.DS_Store
+__pycache__/
+.env*

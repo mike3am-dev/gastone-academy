@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4096" height="4096" viewBox="0 0 1254 1254">
+<title>Gastone Academy</title>
+<defs><linearGradient id="fur" x1=".26" y1=".1" x2=".68" y2=".93"><stop stop-color="#0acc8a"/><stop offset="1" stop-color="#004e51"/></linearGradient>
+<linearGradient id="nose" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#00aa80"/><stop offset="1" stop-color="#005659"/></linearGradient></defs>
+<path fill="#dcfbf1" d="M0 0h1254v1254H0z"/>
+<path fill="#ffbe00" d="M1043 125q2-6 4 0Q1056 193 1119 201q5 2 0 4Q1057 214 1047 280q-2 5-4 0Q1034 216 971 205q-5-2 0-4Q1036 191 1043 125"/>
+<path fill="url(#fur)" fill-rule="evenodd" d="M579 327C437 391 503 521 552 597C687 801 674 1022 515 1098C327 1186 96 1043 150 831C176 729 267 660 316 549C372 413 513 280 643 276C807 271 752 412 949 332C876 378 873 430 822 479C757 539 699 514 695 637Q695 715 677 750C628 600 440 443 579 327M705 382a29 32 0 1 0 58 0a29 32 0 1 0-58 0"/>
+<path fill="url(#nose)" d="M958 330C1059 274 1128 314 1083 414C1077 565 1019 684 909 672C888 669 887 692 865 722Q796 817 687 793C757 720 725 614 779 568C832 661 1031 674 1056 416C1006 407 954 369 958 330"/>
+</svg>

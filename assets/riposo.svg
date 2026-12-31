@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 182">
+<title>Gastone a riposo</title>
+<ellipse cx="139" cy="158" rx="131" ry="15" fill="#c6e7d8"/>
+<path fill="#843821" d="M92 44Q46 27 31 79C25 107 3 112 6 137Q9 170 62 156L101 120ZM188 44Q234 27 249 79C255 107 277 112 274 137Q271 170 218 156L179 120Z"/>
+<path fill="#b25227" d="M82 42Q48 34 35 81T12 131Q17 158 54 139L87 77ZM198 42Q232 34 245 81T268 131Q263 158 226 139L193 77Z"/>
+<path fill="#d87330" d="M61 114C46 59 92 14 140 21C188 14 234 59 219 114Q211 141 140 147Q69 141 61 114"/>
+<path fill="#fffbef" d="M122 22Q140 18 158 22C140 56 160 85 194 110L182 142L91 138L86 110C120 85 140 56 122 22"/>
+<path fill="none" stroke="#432423" stroke-width="7" stroke-linecap="round" d="M72 85q18 17 35 0m66 0q18 17 35 0"/>
+<path fill="none" stroke="#f6ad56" stroke-width="10" stroke-linecap="round" d="M81 63q12-9 22-4m74 0q10-5 22 4"/>
+<path fill="#f3e5cc" d="M39 158Q22 124 78 117H202Q254 121 241 158Z"/>
+<path fill="#fffdf4" d="M38 151Q29 107 80 114Q89 116 96 149H38ZM242 151Q251 107 200 114Q191 116 184 149Z"/>
+<path fill="none" stroke="#ead6bb" stroke-width="4" stroke-linecap="round" d="M53 152q-1-12 5-15m11 15q-1-12 5-15m153 15q1-12-5-15m-11 15q1-12-5-15"/>
+<path fill="#68311f" d="M97 123Q140 103 183 123Q179 163 140 157Q101 163 97 123"/>
+<path fill="#faf2df" d="M140 112C93 72 56 118 84 146Q109 166 140 139Q171 166 196 146C224 118 187 72 140 112"/>
+<path fill="#26232a" d="M116 110Q116 101 140 101Q164 101 164 110Q161 129 140 132Q119 129 116 110"/>
+<ellipse cx="132" cy="109" rx="9" ry="3" fill="#6c5959"/>
+<g fill="#ad8e75"><circle cx="102" cy="128" r="2"/><circle cx="112" cy="134" r="2"/><circle cx="178" cy="128" r="2"/><circle cx="168" cy="134" r="2"/></g>
+<path fill="#ffb520" d="M236 6Q237 21 252 22Q237 25 236 39Q234 25 220 22Q234 21 236 6M45 13Q46 24 56 25Q46 27 45 37Q43 27 33 25Q43 24 45 13"/>
+</svg>
